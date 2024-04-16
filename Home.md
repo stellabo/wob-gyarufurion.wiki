@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # wiki_test
 ## first
 aaa
